@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#073B3A" />
+  <title>QMed AI | Hybrid Disease Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" data-page="home"><span class="brand-mark">Q</span><span>QMed <b>AI</b><small>INTELLIGENT HEALTH ANALYTICS</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home" data-page="home" class="nav-link active">Home</a>
+      <a href="#about" data-page="about" class="nav-link">About</a>
+      <a href="#dashboard" data-page="dashboard" class="nav-link">Dashboard</a>
+      <a href="#contact" data-page="contact" class="nav-link">Contact</a>
+      <button class="btn btn-outline btn-small" data-page="login">Login</button>
+      <button class="btn btn-primary btn-small" data-page="register">Get Started <span>↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> NEXT-GENERATION HEALTH INTELLIGENCE</div>
+          <h1>Smarter Healthcare Through <em>Hybrid Quantum-Classical AI</em></h1>
+          <p class="hero-sub">Empowering early disease detection through the combination of classical machine learning and quantum computing.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" data-page="register">Get Started <span>→</span></button>
+            <button class="btn btn-glass btn-large" data-page="about">Explore Technology <span>↗</span></button>
+          </div>
+          <div class="hero-proof"><div class="avatar-stack"><i>✚</i><i>⌘</i><i>◎</i></div><span>Research-focused healthcare innovation</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="medical-card">
+            <div class="medical-card-top"><span class="mini-icon">✚</span><span>QMED INTELLIGENCE</span><span class="live-dot">● LIVE DEMO</span></div>
+            <div class="scan-visual"><div class="scan-ring ring-a"></div><div class="scan-ring ring-b"></div><div class="scan-core">✚</div><div class="scan-line"></div></div>
+            <div class="scan-label"><b>AI-powered health insights</b><small>Classical + quantum research workflow</small></div>
+            <div class="signal-row"><span>DATA</span><div><i></i></div><strong>READY</strong></div>
+          </div>
+          <div class="float-chip chip-top">⚛ Quantum circuits</div><div class="float-chip chip-bottom">⌁ Data intelligence</div>
+        </div>
+      </div>
+      <div class="trust-strip"><span>BUILT FOR EXPLORATION IN</span><b>HEALTHCARE AI</b><b>DATA SCIENCE</b><b>QUANTUM ML</b><b>EARLY DETECTION</b></div>
+      <div class="section-wrap">
+        <div class="section-heading"><span class="eyebrow">PLATFORM CAPABILITIES</span><h2>Technology with a <em>health-first purpose.</em></h2><p>Explore a unified workspace for medical dataset analysis and machine learning experimentation.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">♡</span><h3>Early Disease Detection</h3><p>Explore patterns in health datasets that may support earlier risk assessment.</p></article>
+          <article class="feature-card"><span class="feature-icon">⚛</span><h3>Hybrid Quantum Learning</h3><p>Understand how quantum circuits can be explored alongside classical algorithms.</p></article>
+          <article class="feature-card"><span class="feature-icon">▦</span><h3>Intelligent Dataset Analysis</h3><p>Preview, inspect and prepare structured health data for model experiments.</p></article>
+          <article class="feature-card"><span class="feature-icon">⌁</span><h3>Prediction Insights</h3><p>Review model outputs, selected features and experiment history.</p></article>
+          <article class="feature-card"><span class="feature-icon">▥</span><h3>Health Analytics</h3><p>Explore interactive charts and evaluation metrics for configured models.</p></article>
+          <article class="feature-card feature-dark"><span class="feature-icon">✧</span><h3>Research Workspace</h3><p>A clear demonstration environment designed for learning and prototyping.</p></article>
+        </div>
+      </div>
+      <div class="how-section"><div class="section-wrap"><div class="section-heading"><span class="eyebrow">SIMPLE WORKFLOW</span><h2>From raw data to <em>research insights.</em></h2></div><div class="steps-grid">
+        <div class="step"><span>01</span><div class="step-icon">⇧</div><h3>Upload Dataset</h3><p>Import a CSV dataset and inspect its structure.</p></div>
+        <div class="step"><span>02</span><div class="step-icon">⌘</div><h3>Preprocess Data</h3><p>Review missing values, duplicates and feature columns.</p></div>
+        <div class="step"><span>03</span><div class="step-icon">⚛</div><h3>Explore Models</h3><p>Choose classical ML or a clearly labeled hybrid demo.</p></div>
+        <div class="step"><span>04</span><div class="step-icon">▥</div><h3>View Analytics</h3><p>Review the output and save the experiment locally.</p></div>
+      </div></div></div>
+      <div class="tech-banner"><div><span class="eyebrow">THE TECHNOLOGY</span><h2>Classical intelligence.<br><em>Quantum possibilities.</em></h2><p>QMed AI is designed to make advanced computational research easier to understand and explore.</p><button class="btn btn-primary" data-page="about">Discover the architecture →</button></div><div class="tech-orbit"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit-center">Q</div><i class="node n1"></i><i class="node n2"></i><i class="node n3"></i></div></div>
+      <div class="section-wrap why-section"><div class="section-heading"><span class="eyebrow">WHY QMED AI</span><h2>Designed for responsible <em>experimentation.</em></h2></div><div class="why-grid"><div><b>01 / Transparent</b><p>Demo outputs are labeled and are not presented as clinical findings.</p></div><div><b>02 / Connected</b><p>Designed with a clear path toward separate API and database services.</p></div><div><b>03 / Accessible</b><p>A simple interface for students, researchers and hackathon teams.</p></div></div></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page" id="about">
+      <div class="inner-hero"><span class="eyebrow">ABOUT THE PROJECT</span><h1>Bringing two computing worlds <em>together.</em></h1><p>QMed AI explores how classical machine learning and quantum machine learning research can be combined in a healthcare data workflow.</p></div>
+      <div class="section-wrap">
+        <div class="about-intro"><div><span class="eyebrow">PROJECT OVERVIEW</span><h2>Why does this matter?</h2></div><p>Medical datasets can contain many variables and complex relationships. Machine learning can help researchers study patterns in these datasets. Quantum machine learning is an emerging research area that investigates whether quantum circuits can offer useful ways to represent and process information. This project provides a learning platform to explore these ideas responsibly.</p></div>
+        <div class="problem-grid"><article><span class="feature-icon">!</span><h3>The Problem</h3><p>Traditional approaches may face challenges with complex, high-dimensional datasets. Early identification of meaningful patterns is an important research goal, but a model's output alone cannot diagnose a person.</p></article><article class="solution-card"><span class="feature-icon">✧</span><h3>Proposed Solution</h3><p>A platform concept combining classical data processing and machine learning with hybrid quantum-classical experiments, where supported, to study disease-related patterns.</p></article></div>
+        <div class="section-heading left-heading"><span class="eyebrow">SYSTEM ARCHITECTURE</span><h2>How the platform <em>connects.</em></h2><p>Conceptual architecture for the complete version of the project.</p></div>
+        <div class="architecture">
+          <div class="arch-box"><b>React Frontend</b><small>Pages · Upload · Dashboard</small></div><div class="arch-arrow">↕ HTTPS / REST API</div>
+          <div class="arch-box arch-green"><b>Node.js + Express</b><small>Authentication · Validation · API gateway</small></div><div class="arch-arrow">↙                  ↘</div>
+          <div class="arch-branches"><div class="arch-box arch-blue"><b>Python FastAPI</b><small>Preprocessing · Classical ML · Quantum experiments</small></div><div class="arch-box"><b>MongoDB</b><small>Users · Dataset metadata · History</small></div></div>
+          <div class="arch-note">Quantum experiments require configured Qiskit or PennyLane packages and may run on a simulator. They are not active in this standalone browser demo.</div>
+        </div>
+        <div class="section-heading left-heading"><span class="eyebrow">COMPUTING APPROACHES</span><h2>Classical vs quantum vs <em>hybrid.</em></h2></div>
+        <div class="compare-grid"><article><span class="compare-number">01</span><h3>Classical ML</h3><p>Uses conventional computers and algorithms such as Logistic Regression, Decision Trees and Random Forest.</p><small>Established machine learning methods</small></article><article><span class="compare-number">02</span><h3>Quantum ML</h3><p>Uses quantum circuits and quantum-inspired data representations as part of experimental learning methods.</p><small>Emerging research field</small></article><article class="compare-highlight"><span class="compare-number">03</span><h3>Hybrid ML</h3><p>Combines classical preprocessing and optimization with a quantum circuit component in one workflow.</p><small>Research direction explored by QMed AI</small></article></div>
+        <div class="objectives"><div><span class="eyebrow">PROJECT OBJECTIVES</span><h2>What we aim to explore.</h2></div><ul><li>Make medical dataset inspection and preprocessing easier.</li><li>Demonstrate classical machine learning workflows.</li><li>Introduce quantum feature maps and variational circuit concepts.</li><li>Compare models using valid evaluation metrics when trained data is available.</li><li>Encourage responsible, transparent use of AI in healthcare research.</li></ul></div>
+        <div class="future-box"><span class="eyebrow">FUTURE SCOPE</span><h2>From prototype to research platform.</h2><p>Future development can add secure user accounts, backend dataset storage, validated disease-specific datasets, trained models, Qiskit/PennyLane simulator experiments, model explainability and clinician-led evaluation.</p></div>
+      </div>
+    </section>
+
+    <!-- AUTH -->
+    <section class="page auth-page" id="login">
+      <div class="auth-art"><div class="auth-art-content"><span class="brand-mark large">Q</span><h2>Better insights begin with better questions.</h2><p>Enter the QMed AI research workspace and explore the future of healthcare analytics.</p><div class="auth-decoration">⚛</div></div></div>
+      <div class="auth-panel"><form id="loginForm" class="auth-form"><span class="eyebrow">WELCOME BACK</span><h1>Sign in to QMed AI</h1><p>Access your research dashboard.</p><label>Email address<input type="email" id="loginEmail" placeholder="you@example.com" required></label><label>Password<input type="password" id="loginPassword" placeholder="Enter your password" required minlength="6"></label><div class="form-between"><label class="check-label"><input type="checkbox" id="rememberMe"> Remember me</label><a href="#" id="forgotLink">Forgot password?</a></div><button class="btn btn-primary btn-block" type="submit">Login to dashboard →</button><div class="form-divider"><span>DEMO ACCESS</span></div><p class="demo-hint">For this browser demo, register a new account or use any email and password after registering.</p><p class="auth-switch">New to QMed AI? <a href="#register" data-page="register">Create an account</a></p></form></div>
+    </section>
+    <section class="page auth-page" id="register">
+      <div class="auth-art"><div class="auth-art-content"><span class="brand-mark large">Q</span><h2>Explore healthcare AI with clarity.</h2><p>Create a local demo profile to access the dataset and analytics workspace.</p><div class="auth-decoration">✧</div></div></div>
+      <div class="auth-panel"><form id="registerForm" class="auth-form"><span class="eyebrow">GET STARTED</span><h1>Create your account</h1><p>Join the QMed AI research workspace.</p><label>Full name<input type="text" id="regName" placeholder="Your full name" required minlength="2"></label><label>Email address<input type="email" id="regEmail" placeholder="you@example.com" required></label><label>Password<input type="password" id="regPassword" placeholder="At least 6 characters" required minlength="6"></label><label>Confirm password<input type="password" id="regConfirm" placeholder="Re-enter password" required minlength="6"></label><button class="btn btn-primary btn-block" type="submit">Create account →</button><p class="demo-hint">Demo accounts are stored only in this browser. Do not use a real or reused password.</p><p class="auth-switch">Already registered? <a href="#login" data-page="login">Sign in</a></p></form></div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="page dashboard-page" id="dashboard">
+      <aside class="sidebar"><div class="side-user"><div class="user-avatar" id="userAvatar">Q</div><div><b id="sideUserName">Guest Researcher</b><small>Research workspace</small></div></div><span class="side-label">WORKSPACE</span><a href="#dashboard" data-page="dashboard" class="side-link active">▦ <span>Overview</span></a><a href="#datasets" data-page="datasets" class="side-link">⇧ <span>Dataset Upload</span></a><a href="#prediction" data-page="prediction" class="side-link">✧ <span>Disease Prediction</span></a><a href="#analytics" data-page="analytics" class="side-link">▥ <span>Analytics</span></a><a href="#history" data-page="history" class="side-link">◷ <span>Prediction History</span></a><a href="#settings" data-page="settings" class="side-link">⚙ <span>Settings</span></a><button class="side-link logout-btn" id="logoutBtn">↪ <span>Logout</span></button><div class="sidebar-note"><span>⚛</span><b>Research mode</b><small>Browser demonstration</small></div></aside>
+      <div class="dashboard-content">
+        <div class="dash-top"><div><span class="eyebrow">OVERVIEW / WORKSPACE</span><h1>Welcome, <em id="welcomeName">Researcher</em></h1><p>Here is your QMed AI workspace at a glance.</p></div><div class="dash-date" id="todayDate"></div></div>
+        <div class="demo-banner"><span>ⓘ</span><div><b>Frontend demonstration mode</b><p>Data and metrics shown here are local demo records, not clinical results or validated model performance.</p></div></div>
+        <div class="stats-grid"><article class="stat-card"><span class="stat-icon mint">▦</span><small>DATASETS UPLOADED</small><b id="statDatasets">0</b><span>In this browser session</span></article><article class="stat-card"><span class="stat-icon blue">✧</span><small>PREDICTIONS RUN</small><b id="statPredictions">0</b><span>Demo experiments</span></article><article class="stat-card"><span class="stat-icon green">⌘</span><small>CLASSICAL MODELS</small><b>4</b><span>Available in design</span></article><article class="stat-card"><span class="stat-icon purple">⚛</span><small>QUANTUM EXPERIMENTS</small><b>0</b><span>Not configured</span></article></div>
+        <div class="dash-grid"><article class="panel chart-panel"><div class="panel-heading"><div><h3>Prediction activity</h3><p>Saved demo predictions by category</p></div><span class="tag">LOCAL DATA</span></div><canvas id="activityChart" height="180"></canvas></article><article class="panel"><div class="panel-heading"><div><h3>Workspace summary</h3><p>Your current activity</p></div></div><div class="summary-list"><div><span class="summary-dot dot-green"></span><span>Datasets</span><b id="summaryDatasets">0</b></div><div><span class="summary-dot dot-blue"></span><span>Predictions</span><b id="summaryPredictions">0</b></div><div><span class="summary-dot dot-purple"></span><span>Hybrid runs</span><b>0</b></div></div><button class="btn btn-primary btn-block" data-page="datasets">Upload a dataset →</button></article></div>
+        <article class="panel recent-panel"><div class="panel-heading"><div><h3>Recent prediction history</h3><p>Latest locally saved demo runs</p></div><button class="text-btn" data-page="history">View all →</button></div><div id="recentTable" class="table-wrap"><div class="empty-state">No predictions yet. Start by exploring the prediction page.</div></div></article>
+      </div>
+    </section>
+
+    <!-- DATASETS -->
+    <section class="page workspace-page" id="datasets">
+      <div class="workspace-main"><div class="page-heading"><span class="eyebrow">WORKSPACE / DATA MANAGEMENT</span><h1>Dataset <em>upload.</em></h1><p>Upload a CSV file to inspect its structure in this browser demonstration.</p></div>
+        <div class="demo-banner"><span>ⓘ</span><div><b>Privacy note</b><p>Choose synthetic or non-sensitive sample data only. This demo parses the file locally and does not securely store medical records.</p></div></div>
+        <div class="panel upload-panel"><div class="dropzone" id="dropzone"><div class="upload-symbol">⇧</div><h3>Drag and drop your dataset here</h3><p>or browse files from your computer</p><label class="btn btn-primary browse-btn">Browse CSV file<input type="file" id="fileInput" accept=".csv,text/csv" hidden></label><small>CSV only · Maximum 5 MB · Synthetic data recommended</small></div><div id="fileStatus" class="file-status"></div></div>
+        <div class="panel dataset-preview"><div class="panel-heading"><div><h3>Dataset preview</h3><p id="datasetMeta">Upload a CSV file to view its details.</p></div><span class="tag" id="datasetTag">NO DATASET</span></div><div class="dataset-stats"><div><small>ROWS</small><b id="rowCount">—</b></div><div><small>COLUMNS</small><b id="colCount">—</b></div><div><small>MISSING CELLS</small><b id="missingCount">—</b></div><div><small>DUPLICATE ROWS</small><b id="duplicateCount">—</b></div></div><div class="table-wrap" id="previewTable"><div class="empty-state">Your dataset preview will appear here.</div></div><div class="preprocess-row"><label>Target column<select id="targetColumn"><option value="">Select after uploading</option></select></label><label class="check-label"><input type="checkbox" id="removeDuplicates" checked> Remove duplicate rows (preview)</label><label class="check-label"><input type="checkbox" id="fillMissing"> Fill missing numeric values (preview)</label><button class="btn btn-primary" id="preprocessBtn" disabled>Apply preview options</button></div></div>
+        <div class="panel"><div class="panel-heading"><div><h3>Dataset history</h3><p>Files processed during this browser session</p></div></div><div id="datasetHistory" class="empty-state">No datasets uploaded yet.</div></div>
+      </div>
+    </section>
+
+    <!-- PREDICTION -->
+    <section class="page workspace-page" id="prediction">
+      <div class="workspace-main"><div class="page-heading"><span class="eyebrow">WORKSPACE / MODEL EXPERIMENT</span><h1>Disease <em>prediction.</em></h1><p>Explore the prediction workflow using clearly labeled sample demonstration outputs.</p></div>
+        <div class="demo-banner warning-banner"><span>⚠</span><div><b>Demonstration only — no trained model connected</b><p>Do not enter real patient information. Demo outputs are illustrative and are not generated by a trained medical model.</p></div></div>
+        <div class="panel prediction-form"><div class="panel-heading"><div><h3>Configure an experiment</h3><p>Select a category and model approach.</p></div><span class="tag">DEMO MODE</span></div><div class="form-grid"><label>Disease category<select id="diseaseSelect"><option value="Diabetes">Diabetes</option><option value="Heart Disease">Heart Disease</option><option value="Breast Cancer">Breast Cancer</option></select></label><label>Model approach<select id="modelSelect"><option value="Classical ML (demo)">Classical Machine Learning</option><option value="Hybrid Quantum-Classical (not configured)">Hybrid Quantum-Classical ML</option></select></label><label class="full-field">Experiment notes (optional)<input id="experimentNotes" type="text" placeholder="e.g. Testing the sample workflow"></label></div><div class="model-info" id="modelInfo">Classical ML algorithms are represented in the project design. No trained model is connected in this frontend-only version.</div><button class="btn btn-primary btn-large" id="predictBtn">Run demonstration workflow →</button></div>
+        <div class="panel result-panel" id="predictionResult"><div class="empty-state"><span class="empty-icon">✧</span><b>Your experiment result will appear here.</b><p>Choose options above and run the clearly labeled demonstration workflow.</p></div></div>
+        <p class="medical-disclaimer"><b>Medical disclaimer:</b> This platform is developed for research and educational purposes. Predictions are not medical diagnoses and must not replace professional medical advice.</p>
+      </div>
+    </section>
+
+    <!-- ANALYTICS -->
+    <section class="page workspace-page" id="analytics">
+      <div class="workspace-main"><div class="page-heading"><span class="eyebrow">WORKSPACE / INSIGHTS</span><h1>Research <em>analytics.</em></h1><p>Visualize your locally saved demonstration activity.</p></div><div class="demo-banner"><span>ⓘ</span><div><b>Metrics status: no model evaluation available</b><p>Accuracy, precision, recall, F1-score, ROC and confusion matrix require predictions from an evaluated trained model. No such metrics are fabricated here.</p></div></div>
+        <div class="stats-grid analytics-stats"><article class="stat-card"><small>TOTAL PREDICTIONS</small><b id="analyticsTotal">0</b><span>Local demo records</span></article><article class="stat-card"><small>MODEL ACCURACY</small><b>—</b><span>Not evaluated</span></article><article class="stat-card"><small>PRECISION / RECALL</small><b>—</b><span>Not evaluated</span></article><article class="stat-card"><small>F1 SCORE</small><b>—</b><span>Not evaluated</span></article></div>
+        <div class="dash-grid"><article class="panel"><div class="panel-heading"><div><h3>Disease category distribution</h3><p>Based on saved demo runs</p></div></div><canvas id="diseaseChart" height="220"></canvas></article><article class="panel"><div class="panel-heading"><div><h3>Model approach usage</h3><p>Hybrid option is not executed</p></div></div><canvas id="modelChart" height="220"></canvas></article></div>
+        <article class="panel"><div class="panel-heading"><div><h3>Model evaluation</h3><p>Available after connecting a trained model and labeled test data</p></div></div><div class="evaluation-placeholder"><span>◎</span><b>Awaiting evaluated model results</b><p>Connect the Python API and submit a valid test set to calculate confusion matrix, ROC curve and feature importance.</p></div></article>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="page workspace-page" id="history"><div class="workspace-main"><div class="page-heading"><span class="eyebrow">WORKSPACE / ACTIVITY</span><h1>Prediction <em>history.</em></h1><p>Review demonstration experiments saved in this browser.</p></div><div class="panel"><div class="panel-heading"><div><h3>All experiments</h3><p>Only local demo records are displayed.</p></div><button class="text-btn" id="clearHistoryBtn">Clear history</button></div><div id="historyTable" class="table-wrap"><div class="empty-state">No prediction history available.</div></div></div></div></section>
+
+    <!-- SETTINGS -->
+    <section class="page workspace-page" id="settings"><div class="workspace-main"><div class="page-heading"><span class="eyebrow">WORKSPACE / PREFERENCES</span><h1>Account <em>settings.</em></h1><p>Basic information for this local browser demo.</p></div><div class="panel settings-panel"><div class="settings-avatar" id="settingsAvatar">Q</div><div><h3 id="settingsName">Guest Researcher</h3><p id="settingsEmail">Not signed in</p><span class="tag">LOCAL DEMO ACCOUNT</span></div></div><div class="panel"><h3>Demo data controls</h3><p class="muted">Your demo profile and experiment records are stored in this browser's local storage. Clearing browser storage will remove them.</p><button class="btn btn-danger" id="resetDemoBtn">Reset local demo data</button></div></div></section>
+
+    <!-- CONTACT -->
+    <section class="page" id="contact"><div class="inner-hero contact-hero"><span class="eyebrow">LET'S CONNECT</span><h1>Have a question? <em>Let's talk.</em></h1><p>Share your feedback, questions or ideas about the QMed AI project.</p></div><div class="section-wrap contact-layout"><form class="panel contact-form" id="contactForm"><h2>Send us a message</h2><p class="muted">This demo validates your message in the browser. MongoDB storage requires the backend.</p><div class="form-grid"><label>Full name<input id="contactName" required placeholder="Your name"></label><label>Email address<input id="contactEmail" type="email" required placeholder="you@example.com"></label><label class="full-field">Subject<input id="contactSubject" required placeholder="How can we help?"></label><label class="full-field">Message<textarea id="contactMessage" rows="5" required placeholder="Write your message..."></textarea></label></div><button class="btn btn-primary" type="submit">Submit message →</button></form><div class="contact-aside"><div class="contact-info-card"><span class="feature-icon">✉</span><h3>Project enquiries</h3><p>Use the contact form to share questions about the prototype and its technical architecture.</p></div><div class="contact-info-card"><span class="feature-icon">⚛</span><h3>Research focus</h3><p>Healthcare data exploration, machine learning and quantum computing education.</p></div><div class="contact-info-card"><span class="feature-icon">⌘</span><h3>Team information</h3><p>QMed AI · College hackathon project prototype.</p></div></div></div></section>
+  </main>
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="#home" data-page="home"><span class="brand-mark">Q</span><span>QMed <b>AI</b><small>INTELLIGENT HEALTH ANALYTICS</small></span></a><p>Exploring the possibilities of hybrid quantum-classical learning for healthcare research.</p><div class="footer-links"><a href="#about" data-page="about">About</a><a href="#contact" data-page="contact">Contact</a><a href="#dashboard" data-page="dashboard">Dashboard</a></div></div><div class="footer-bottom"><span>© 2026 QMed AI. Educational prototype.</span><span>Not for clinical use · Privacy-first demo</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
